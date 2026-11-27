@@ -2,7 +2,7 @@
 
 Senior Software Engineer | AI Platforms, Computer Vision & Backend Systems
 
-[<img src="icons/envelope-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/envelope-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> alexakerman@outlook.com](mailto:alexakerman@outlook.com) | [<img src="icons/linkedin-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/linkedin-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> linkedin.com/in/akermanalex](https://www.linkedin.com/in/akermanalex/) | [<img src="icons/github-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/github-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> github.com/alexander-akerman](https://github.com/alexander-akerman)
+[<img src="icons/envelope-light.svg" width="14" height="14" alt="">](icons/envelope-light.svg#gh-light-mode-only)[<img src="icons/envelope-dark.svg" width="14" height="14" alt="">](icons/envelope-dark.svg#gh-dark-mode-only) [alexakerman@outlook.com](mailto:alexakerman@outlook.com) | [<img src="icons/linkedin-light.svg" width="14" height="14" alt="">](icons/linkedin-light.svg#gh-light-mode-only)[<img src="icons/linkedin-dark.svg" width="14" height="14" alt="">](icons/linkedin-dark.svg#gh-dark-mode-only) [linkedin.com/in/akermanalex](https://www.linkedin.com/in/akermanalex/) | [<img src="icons/github-light.svg" width="14" height="14" alt="">](icons/github-light.svg#gh-light-mode-only)[<img src="icons/github-dark.svg" width="14" height="14" alt="">](icons/github-dark.svg#gh-dark-mode-only) [github.com/alexander-akerman](https://github.com/alexander-akerman)
 
 ## Professional Summary
 
