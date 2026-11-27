@@ -1,8 +1,8 @@
 # Alexander Akerman
 
-Software Engineer | AI Platforms | Computer Vision | Backend Systems
+Senior Software Engineer | AI Platforms, Computer Vision & Backend Systems
 
-[alexakerman@outlook.com](mailto:alexakerman@outlook.com) | [linkedin.com/in/akermanalex](https://www.linkedin.com/in/akermanalex/) | [github.com/alexander-akerman](https://github.com/alexander-akerman)
+[<img src="icons/envelope-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/envelope-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> alexakerman@outlook.com](mailto:alexakerman@outlook.com) | [<img src="icons/linkedin-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/linkedin-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> linkedin.com/in/akermanalex](https://www.linkedin.com/in/akermanalex/) | [<img src="icons/github-light.svg#gh-light-mode-only" width="14" height="14" alt=""><img src="icons/github-dark.svg#gh-dark-mode-only" width="14" height="14" alt=""> github.com/alexander-akerman](https://github.com/alexander-akerman)
 
 ## Professional Summary
 
@@ -36,7 +36,7 @@ Software engineer with 15 years of experience, serving as lead engineer for mult
 
 Metadata Tools
 
-- Developed and maintained a full-stack metadata application for internal users using React, Java, Spring, and Neo4j.
+- Built a full-stack application to manage eBay’s entity taxonomy for a department of about 30 people. It eliminated manual spreadsheet synchronization and cut taxonomy update time from weeks to hours.
 
 
 #### Software Engineer | 2011-2014
